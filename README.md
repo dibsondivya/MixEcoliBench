@@ -125,7 +125,7 @@ Overall, this analysis produces LaTeX tables:
 All analyses are performed directly from the supplied manifest files and processed tool outputs included in this repository. 
 Bash scripts were written to produce the utilised results files from the raw tool outputs.
 No external databases, software or internet access are required to reproduce the tables and figures once the required R packages have been installed.
-
+The raw simulated metagenomes have been deposited in Figshare at https://doi.org/10.6084/m9.figshare.33940657.
 
 ## Citation
 
