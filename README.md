@@ -25,7 +25,11 @@ Running the analysis script will recreate these files from the supplied input da
 ├── analysis.R
 ├── data/
 │   ├── st_serotype_mixed_range_fixed_manifest.tsv
-│   └── st_serotype_mixed_range_rare_manifest.tsv
+│   ├── st_serotype_mixed_range_rare_manifest.tsv
+│   ├── metadata.xlsx: complete metadata of all strains used for simulation
+│   ├── genome_abundance_matrix.tsv: strain-level compositions per simulated metagenome
+│   ├── arg_abundance_matrix.tsv: summarised ARG abundances for simulated metagenomes in ARG dataset
+│   └── vg_abundance_matrix.tsv: summarised VG abundances for simulated metagenomes in VG dataset
 ├── results/
 │   ├── ecoli_torsten_mlst.tsv
 │   ├── compiled_mlst-cge_mlst.tsv
